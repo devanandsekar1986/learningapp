@@ -1,0 +1,7 @@
+F:\Study\Lab\Lab1\learningapp\bin\Publish\learningapp.exe
+F:\Study\Lab\Lab1\learningapp\bin\Publish\appsettings.Development.json
+F:\Study\Lab\Lab1\learningapp\bin\Publish\appsettings.json
+F:\Study\Lab\Lab1\learningapp\bin\Publish\learningapp.dll
+F:\Study\Lab\Lab1\learningapp\bin\Publish\learningapp.deps.json
+F:\Study\Lab\Lab1\learningapp\bin\Publish\learningapp.runtimeconfig.json
+F:\Study\Lab\Lab1\learningapp\bin\Publish\learningapp.pdb

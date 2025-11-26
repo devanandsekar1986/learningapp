@@ -1,0 +1,5 @@
+{
+    "dotnet.defaultSolution": "learningapp.sln",
+    "appService.defaultWebAppToDeploy": "/subscriptions/40ddd560-f163-42a4-828d-69728b7ea9d4/resourceGroups/Test/providers/Microsoft.Web/sites/learningapp915",
+    "appService.deploySubpath": "learningapp\\bin\\Publish"
+}
